@@ -37,7 +37,7 @@
 
 ✦ : [@D3V0TION](https://github.com/D3V0TION) is Ponytown's Two Time (Forsaken) !
 
-✦ : [@altarofnightshade](@https://github.com/altarofnightshade) is Ponytown's Azure (Forsaken) !
+✦ : [@altarofnightshade](https://github.com/altarofnightshade) is Ponytown's Azure (Forsaken) !
 ㅤ
 
 ㅤ
@@ -52,6 +52,8 @@
 
 <p align="center"><img width="150" height="" alt="image" src="https://64.media.tumblr.com/c8d2888191dcf5a81e23c9d89febbcf9/cdc8eb682477ecb6-fe/s2048x3072/56fc86ea5670a3c56c2804a91334f0da2a310506.pnj" />
 ㅤ
+  ✦ : [@D3V0TION](https://github.com/D3V0TION) and [@altarofnightshade](@https://github.com/altarofnightshade) are Azuretime (Forsaken) !
+
   
   
 ㅤ
@@ -63,4 +65,5 @@
 ㅤ
 
 <p align="center"><img width="200" height="" alt="image" src="https://64.media.tumblr.com/05bb7f34ef5d406725b73db4265fbeb5/cdc8eb682477ecb6-ac/s2048x3072/9520627dfd17b50488ad4853e4cab3385801052f.pnj" />
+
 
