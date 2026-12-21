@@ -17,6 +17,9 @@
 
 
 ✦ : [@voidpup](https://github.com/voidpup) heavykins Noli (Roblox) ! 
+
+✦ : [@T0uchtonetelephone](https://github.com/T0uchtonetelephone) heavykins Cesar Torres (The mandela catalogue) !
+
 ㅤ
 
 ㅤ
@@ -24,8 +27,20 @@
   
 <p align="center"><img width="150" height="" alt="image" src="https://64.media.tumblr.com/90ae83afd51b0667905b3b3af3d96d7f/cdc8eb682477ecb6-8b/s2048x3072/d6fbf51d4a4c248b95bdd6c7463e201ab6f6d0ca.pnj" />
   
+✦ : [@casinosdebt](https://github.com/casinosdebt) is Ponytown's Lance (Forsaken) !
+
+✦ : [@lovingl3tters](https://github.com/lovingl3tters) is Ponytown's Caporegime (Forsaken) !
+
+✦ : [@T0uchtonetelephone](https://github.com/T0uchtonetelephone) is Ponytown's Cesar Torres (The mandela catalogue) !
+
+✦ :[@R3QUI3MSINN3R](https://github.com/R3QUI3MSINN3R) is Ponytown's Pizza Guy (Pizza Game Beta) !
+
+✦ : [@D3V0TION](https://github.com/D3V0TION) is Ponytown's Two Time (Forsaken) !
+
+✦ : [@altarofnightshade](@https://github.com/altarofnightshade) is Ponytown's Azure (Forsaken) !
 ㅤ
-  
+
+ㅤ
   
 
 
