@@ -59,7 +59,9 @@
 ✦ : [@planetlordd](https://github.com/planetlordd) is Ponytown's Planetlord (Lifesteal smp) !
 
 ㅤ
-✦ : [@DELUXEB0MB](https://github.com/DELUXEB0MB) as ponytowns Man from the Shadow (Minecraft horror mod) !
+✦ : [@DELUXEB0MB](https://github.com/DELUXEB0MB) as Ponytown's Man from the Shadow (Minecraft horror mod) !
+
+[@sweetdovey](https://github.com/sweetdovey) as Ponytown's One (BFDI) !
 
 ㅤ
   
