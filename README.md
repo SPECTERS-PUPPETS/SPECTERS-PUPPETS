@@ -111,11 +111,11 @@
 <p align="center"><img width="200" height="" alt="image" src="https://64.media.tumblr.com/05bb7f34ef5d406725b73db4265fbeb5/cdc8eb682477ecb6-ac/s2048x3072/9520627dfd17b50488ad4853e4cab3385801052f.pnj" />
 
 
-✦ : [flowersan02](https://github.com/flowersan02) is the #1 fan of Pizzashades : Elliot x Caporegime (Forsaken) !
+✦ : [flowersan02](https://github.com/flowersan02) is the #1 fan of Pizzashades (Forsaken) !
 
-✦ : [@Enchantyy](https://github.com/Enchantyy) is the #1 fan of Chickenspawn : Shedletsky x Two time (forsaken) !
+✦ : [@Enchantyy](https://github.com/Enchantyy) is the #1 fan of Chickenspawn (Forsaken) !
 
-✦ : [@MxPuzzles](https://github.com/MxPuzzles) is The #1 fan of Gunshow : Mr.Puzzles x WPNZ (SMG4/Calling All Villians) !
+✦ : [@MxPuzzles](https://github.com/MxPuzzles) is The #1 fan of Gunshow (SMG4/Calling All Villians) !
 
 ✦ : [@LCB67](https://github.com/LCB67) is The #1 fan of Coilsword (phighting) !
 
