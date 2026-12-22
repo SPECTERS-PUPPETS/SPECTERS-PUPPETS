@@ -24,6 +24,7 @@
 
 ✦ : [@Jeverus](https://github.com/Jeverus) heavykins Slasher (Forsaken) !
 
+✦ : [@Chemicalshot](https://github.com/Chemicalshot) heavykins Wemmbu! (MCYT) !
 
 
 ㅤ
@@ -45,7 +46,7 @@
 
 ✦ : [@altarofnightshade](https://github.com/altarofnightshade) is Ponytown's Azure (Forsaken) !
 
-✦ : [@dearvoidstar](https://github.com/dearvoidstar) is Ponytown's Noli (Forsaken) !
+✦ : [@Chemicalshot](https://github.com/Chemicalshot) is Ponytown's Wemmbu! (MCYT) !
 
 ✦ : [@SLIMECICLEE](https://github.com/SLIMECICLEE) is Ponytown's Slimecicle (SMP) !
 
