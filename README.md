@@ -20,6 +20,12 @@
 
 ✦ : [@T0uchtonetelephone](https://github.com/T0uchtonetelephone) heavykins Cesar Torres (The mandela catalogue) !
 
+✦ : [@D0R-fic](https://github.com/DOR-fic) heavykins Metal Sonic (Sonic The Hedgehog) !
+
+✦ : [@Jeverus](https://github.com/Jeverus) heavykins Slasher (Forsaken) !
+
+
+
 ㅤ
 
 ㅤ
@@ -38,6 +44,12 @@
 ✦ : [@D3V0TION](https://github.com/D3V0TION) is Ponytown's Two Time (Forsaken) !
 
 ✦ : [@altarofnightshade](https://github.com/altarofnightshade) is Ponytown's Azure (Forsaken) !
+
+✦ : [@dearvoidstar](https://github.com/dearvoidstar) is Ponytown's Noli (Forsaken) !
+
+✦ : [@SLIMECICLEE](https://github.com/SLIMECICLEE) is Ponytown's Slimecicle (SMP) !
+
+✦ : [@Jeverus](https://github.com/Jeverus) is Ponytown's Slasher (Forsaken) !
 ㅤ
 
 ㅤ
@@ -46,6 +58,8 @@
 
 <p align="center"><img width="150" height="" alt="image" src="https://64.media.tumblr.com/ecbd2a246b0d5c12c7b746163022a59b/cdc8eb682477ecb6-f3/s2048x3072/34091b9d277f3e7ae4607ab24aa135f0f5b9ae2c.pnj" />
 ㅤ
+
+ ✦ : [@D0R-fic](https://github.com/DOR-fic) Yumeships with Mafioso (dream game/frozen soul) !
   
   
 ㅤ
