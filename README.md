@@ -53,6 +53,8 @@
 ✦ : [@Jeverus](https://github.com/Jeverus) is Ponytown's Slasher (Forsaken) !
 
 ✦ : [@flowersan02](https://github.com/flowersan02) is Ponytown's Elliot (Work at a pizza place) !
+
+✦ : [@LAWRlE](https://github.com/LAWRlE) is Ponytown's Lawrie (Brawl Stars) !
 ㅤ
 
 ㅤ
@@ -63,6 +65,8 @@
 ㅤ
 
  ✦ : [@D0R-fic](https://github.com/DOR-fic) Yumeships with Mafioso (dream game/frozen soul) !
+
+ ✦ : [@LAWRlE](https://github.com/LAWRlE) Yumeships with Lawrie (Brawl Stars) !
   
   
 ㅤ
@@ -90,5 +94,5 @@
 
 ✦ : [flowersan02](https://github.com/flowersan02) is the #1 fan of Pizzashades (Elliot x Caporegime) (Forsaken) !
 
-[@Enchantyy](https://github.com/Enchantyy) is the #1 fan of Chickenspawn (Shedletsky x Two time) (forsaken) !
+✦ : [@Enchantyy](https://github.com/Enchantyy) is the #1 fan of Chickenspawn (Shedletsky x Two time) (forsaken) !
 
