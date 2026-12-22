@@ -55,6 +55,8 @@
 ✦ : [@flowersan02](https://github.com/flowersan02) is Ponytown's Elliot (Work at a pizza place) !
 
 ✦ : [@LAWRlE](https://github.com/LAWRlE) is Ponytown's Lawrie (Brawl Stars) !
+
+✦ : [@planetlordd](https://github.com/planetlordd) is Ponytown's Planetlord (Lifesteal smp) !
 ㅤ
 
 ㅤ
