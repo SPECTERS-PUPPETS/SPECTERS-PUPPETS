@@ -85,6 +85,8 @@
  ✦ : [@rolzach](https://github.com/rolzach) & [LCB67](https://github.com/LCB67) are Hongsang (Limbus Company) and Devesful (Die of Death) !
 
  ✦ :  [@Enchantyy](https://github.com/Enchantyy) & [@Tastyreality](https://github.com/Tastyreality) are Honasaki and Minoharu (Project sekai)
+
+  ✦ :  [@P1NKIEPROMI2E](https://github.com/P1NKIEPROMI2E) & [@prwttyseal](https://github.com/prwttyseal) are Jadedave and Karezi (homestuck) !
   
   
 ㅤ
