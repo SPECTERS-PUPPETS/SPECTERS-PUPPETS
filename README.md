@@ -3,7 +3,7 @@
 
 
 </div>
-<p align="center"><img width="300" height="" alt="image" src="https://64.media.tumblr.com/edb507fd03890a1eb315ca97ec188d4e/cdc8eb682477ecb6-a4/s2048x3072/f3645aea142273073d97658c82c338d277a81a41.pnj" />
+<p align="center"><img width="300" height="" alt="image" src="https://64.media.tumblr.com/10e92bd610eb29c87312002f55314dfc/cdc8eb682477ecb6-7f/s2048x3072/89deb03e2c4bede18dc20ecdc53ddd1486415a98.pnj" />
 
 
   <div align="center">
@@ -99,10 +99,6 @@
 
   ✦ :  [@P1NKIEPROMI2E](https://github.com/P1NKIEPROMI2E) & [@prwttyseal](https://github.com/prwttyseal) are Jadedave and Karezi (homestuck) !
   
-  
-ㅤ
-
-<p align="center"><img width="150" height="" alt="image" src="https://64.media.tumblr.com/e45fa045fd7d417a8a3ab51fe7c78b4b/cdc8eb682477ecb6-19/s2048x3072/3bc136ffc31cea49b73f9366c5f5076248d935a7.pnj" />
 ㅤ
   
   
