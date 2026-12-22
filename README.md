@@ -32,6 +32,8 @@
 
 ✦ : [@SONNELLINOENTHUSIAST](https://github.com/SONNELLINOENTHUSIAST) fictionkins Mafioso (Forsaken) !
 
+✦ : [@vilicaleb](https://github.com/vilicaleb) fictionkins Caleb244 (Roblox) !
+
 ㅤ
 
 ㅤ
@@ -59,7 +61,7 @@
 
 ✦ : [@flowersan02](https://github.com/flowersan02) is Ponytown's Elliot (Work at a pizza place) !
 
-✦ : [@LAWRlE](https://github.com/LAWRlE) is Ponytown's Lawrie (Brawl Stars) !
+✦ : [@LAWRlE](https://github.com/LAWRlE) is Ponytown's Lawries) !
 
 ✦ : [@planetlordd](https://github.com/planetlordd) is Ponytown's Planetlord (Lifesteal smp) !
 
@@ -76,8 +78,13 @@
 
 ✦ : [@N0VALIT3](https://github.com/N0VALIT3) is Ponytown's Medkit (Phighting) !
 
-✦ : [@SONNELLINOENTHUSIAST](https://github.com/SONNELLINOENTHUSIAST) is Ponytown's Mafioso (Forsaken) !
+✦ : [@SONNELLINOENTHUSIAST](https://github.com/SONNELLINOENTHUSIAST) is Ponytown's Mafioso (Forsaken) 
 
+✦ : [@PESKYMAILMAN](https://github.com/PESKYMAILMAN) is Ponytown's Spamton (Deltarune) !
+
+✦ : [@V0IDBURGERS](https://github.com/V0IDBURGERS) is Ponytown's 007n7 (Roblox) !
+
+✦ : [@witheringpetals](https://github.com/witheringpetals) is Ponytown's Pure Vanilla Cookie (CRK) !
 ㅤ
   
 
@@ -102,6 +109,8 @@
  ✦ :  [@Enchantyy](https://github.com/Enchantyy) & [@Tastyreality](https://github.com/Tastyreality) are Honasaki and Minoharu (Project sekai)
 
   ✦ :  [@P1NKIEPROMI2E](https://github.com/P1NKIEPROMI2E) & [@prwttyseal](https://github.com/prwttyseal) are Jadedave and Karezi (homestuck) !
+
+  ✦ : [@PESKYMAILMAN](https://github.com/PESKYMAILMAN) & [@javoks](https://github.com/javoks) are MedHammer (Phighting) !
   
 ㅤ
   
@@ -118,4 +127,6 @@
 ✦ : [@MxPuzzles](https://github.com/MxPuzzles) is The #1 fan of Gunshow (SMG4/Calling All Villians) !
 
 ✦ : [@LCB67](https://github.com/LCB67) is The #1 fan of Coilsword (phighting) !
+
+✦ : [@vilicaleb](https://github.com/vilicaleb) is The #1 fan of ViliCaleb (Roblox) !
 
