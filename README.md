@@ -30,6 +30,7 @@
 
 ✦ : [@MissingTextuer](https://github.com/MissingTextuer) heavykins Fangsworth (Regretevator) !
 
+✦ : [@SONNELLINOENTHUSIAST](https://github.com/SONNELLINOENTHUSIAST) heavykins Mafioso (Forsaken) !
 
 ㅤ
 
@@ -71,8 +72,11 @@
 
 ✦ : [@MxPuzzles](https://github.com/MxPuzzles) is Ponytown's Mr.Puzzles (SMG4/Calling All Villians) !
 
-✦ : [@pupvalite](https://github.com/pupvalite) is Astro Novalite (Dandy's World) !
+✦ : [@pupvalite](https://github.com/pupvalite) is Ponytown's Astro Novalite (Dandy's World) !
 
+✦ : [@N0VALIT3](https://github.com/N0VALIT3) is Ponytown's Medkit (Phighting) !
+
+✦ : [@SONNELLINOENTHUSIAST](https://github.com/SONNELLINOENTHUSIAST) is Ponytown's Mafioso (Forsaken) !
 
 ㅤ
   
@@ -112,4 +116,6 @@
 ✦ : [@Enchantyy](https://github.com/Enchantyy) is the #1 fan of Chickenspawn : Shedletsky x Two time (forsaken) !
 
 ✦ : [@MxPuzzles](https://github.com/MxPuzzles) is The #1 fan of Gunshow : Mr.Puzzles x WPNZ (SMG4/Calling All Villians) !
+
+✦ : [@LCB67](https://github.com/LCB67) is The #1 fan of Coilsword (phighting) !
 
