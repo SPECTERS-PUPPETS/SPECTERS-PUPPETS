@@ -73,6 +73,8 @@
   ✦ : [@D3V0TION](https://github.com/D3V0TION) & [@altarofnightshade](https://github.com/altarofnightshade) are Azuretime (Forsaken) !
 
  ✦ : [@rolzach](https://github.com/rolzach) & [LCB67](https://github.com/LCB67) are Hongsang (Limbus Company) and Devesful (Die of Death) !
+
+ ✦ :  [@Enchantyy](https://github.com/Enchantyy) & [@Tastyreality](https://github.com/Tastyreality) are Honasaki and Minoharu (Project sekai)
   
   
 ㅤ
