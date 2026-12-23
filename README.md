@@ -16,7 +16,6 @@
 <p align="center"><img width="150" height="" alt="image" src="https://64.media.tumblr.com/2612efe0f37f0703fe3e65c58a3d6b52/cdc8eb682477ecb6-f3/s2048x3072/ef2f8c734f75754c24fd543949103f9fc44ad2dc.pnj" />
 
 
-✦ : [@voidpup](https://github.com/voidpup) fictionkins Noli (Roblox) ! 
 
 ✦ : [@T0uchtonetelephone](https://github.com/T0uchtonetelephone) fictionkins Cesar Torres (The mandela catalogue) !
 
@@ -35,6 +34,12 @@
 ✦ : [@vilicaleb](https://github.com/vilicaleb) fictionkins Caleb244 (Roblox) !
 
 ✦ : [@theemotionalside](https://github.com/theemotionalside) fictionkins The Heart (Chonny's Charming Chaos Compendium) !
+
+✦ : [@theultimatekohamster](https://github.com/theultimatekohamster) fictionkins Itrapped (Roblox) ! 
+
+✦ : [@T0R4X](https://github.com/T0R4X) fictionkins Medic (Team Fortress 2) !
+
+✦ : [@god-of-stories](https://github.com/god-of-stories) fictionkins Loki Laufeyson (Marvel) !
 
 ㅤ
 
@@ -91,8 +96,18 @@
 
 ✦ : [@2099s](https://github.com/2099s) is pony town's Miguel O'Hara (From ATSV/Marvel Comics) !
 
-✦ : [@theemotionalside](https://github.com/theemotionalside) is ponytown's The Heart (Chonny's Charming Chaos Compendium) !
-  
+✦ : [@theemotionalside](https://github.com/theemotionalside) is Ponytown's The Heart (Chonny's Charming Chaos Compendium) !
+
+✦ : [@disorderlyfashion](https://github.com/disorderlyfashion) is Ponytown's Raphael (tmnt 2012) !
+
+✦ : [@theultimatekohamster](https://github.com/theultimatekohamster) is Ponytown's Itrapped (Roblox) ! 
+
+✦ : [@T0R4X](https://github.com/T0R4X) is Ponytown's Medic (Team Fortress 2) !
+
+✦ : [@god-of-stories](https://github.com/god-of-stories) is Ponytown's Loki Laufeyson (Marvel) !
+
+
+
 
 
 <p align="center"><img width="150" height="" alt="image" src="https://64.media.tumblr.com/ecbd2a246b0d5c12c7b746163022a59b/cdc8eb682477ecb6-f3/s2048x3072/34091b9d277f3e7ae4607ab24aa135f0f5b9ae2c.pnj" />
@@ -135,4 +150,6 @@
 ✦ : [@LCB67](https://github.com/LCB67) is The #1 fan of Coilsword (phighting) !
 
 ✦ : [@vilicaleb](https://github.com/vilicaleb) is The #1 fan of ViliCaleb (Roblox) !
+
+✦ : [@disorderlyfashion](https://github.com/disorderlyfashion) is The #1 fan of Mothpool (Warrior cats) !
 
