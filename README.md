@@ -46,6 +46,8 @@
 ✦ : [@ultronirl](https://github.com/ultronirl) fictionkins Ultron (Marvel) !
 
 ✦ : [@zephhatred](https://github.com/zephhatred) fictionkins Travis Rapid (tmirb) !
+
+✦ : [@Coinsflips](https://github.com/Coinsflips) fictionkins Chance (Forsaken) !
 ㅤ
 
 ㅤ
@@ -126,6 +128,8 @@
 ✦ : [@Aspenolia](https://github.com/Aspenolia) is Ponytown's Lord Azure Wrath (Void Star/Roblox) !
 
 ✦ : [@siannkit](https://github.com/siannkit) is Ponytown's Shadow Milk Cookie (CRK) !
+
+✦ : [@Coinsflips](https://github.com/Coinsflips) is Ponytown's Chance (Forsaken) !
 
 
 
