@@ -41,6 +41,8 @@
 
 ✦ : [@god-of-stories](https://github.com/god-of-stories) fictionkins Loki Laufeyson (Marvel) !
 
+✦ : [@voidpup](https://github.com/voidpup) fictionkins Noli (Roblox) !
+
 ㅤ
 
 ㅤ
@@ -106,6 +108,12 @@
 
 ✦ : [@god-of-stories](https://github.com/god-of-stories) is Ponytown's Loki Laufeyson (Marvel) !
 
+✦ : [@DucksEatBreads](https://github.com/DucksEatBreads) is Ponytown's John Constantine (DC) !
+
+✦ : [@naturalharmoniaa](https://github.com/naturalharmoniaa) is Ponytown's Natural harmonia gropius (Pokémon) !
+
+ ✦ : [@antoneIIi](https://github.com/antoneIIi) is PonyTown's Lando Norris !
+
 
 
 
@@ -116,6 +124,13 @@
  ✦ : [@D0R-fic](https://github.com/DOR-fic) Yumeships with Mafioso (dream game/frozen soul) !
 
  ✦ : [@LAWRlE](https://github.com/LAWRlE) Yumeships with Lawrie (Brawl Stars) !
+
+ ✦ : [@CinnamonSwirlHaze](https://github.com/CinnamonSwirlHaze) Yumeships with with Wifies (mcyt) !
+
+ ✦ : [@naturalharmoniaa](https://github.com/naturalharmoniaa) is Yumeships with Natural harmonia gropius (Pokémon) !
+
+ ✦ : [@antoneIIi](https://github.com/antoneIIi) is Yumeships with George Russell (F1) !
+ 
   
   
 ㅤ
@@ -132,6 +147,8 @@
   ✦ :  [@P1NKIEPROMI2E](https://github.com/P1NKIEPROMI2E) & [@prwttyseal](https://github.com/prwttyseal) are Jadedave and Karezi (homestuck) !
 
   ✦ : [@PESKYMAILMAN](https://github.com/PESKYMAILMAN) & [@javoks](https://github.com/javoks) are MedHammer (Phighting) !
+
+  ✦ : [@dr-vanta](https://github.com/dr-vanta) & [@Coinsflips](https://github.com/Coinsflips) are Lance and Chance (Forsaken) !
   
 ㅤ
   
@@ -143,6 +160,8 @@
 
 ✦ : [flowersan02](https://github.com/flowersan02) is the #1 fan of Pizzashades (Forsaken) !
 
+✦ : [@lovingl3tters](https://github.com/lovingl3tters) is the #2 fan of Pizzashades (Forsaken) !
+
 ✦ : [@Enchantyy](https://github.com/Enchantyy) is the #1 fan of Chickenspawn (Forsaken) !
 
 ✦ : [@MxPuzzles](https://github.com/MxPuzzles) is The #1 fan of Gunshow (SMG4/Calling All Villians) !
@@ -153,3 +172,4 @@
 
 ✦ : [@disorderlyfashion](https://github.com/disorderlyfashion) is The #1 fan of Mothpool (Warrior cats) !
 
+✦ : [@CinnamonSwirlHaze](https://github.com/CinnamonSwirlHaze) is The #1 fan of SquidSwag (mcyt) !
