@@ -114,8 +114,9 @@
 
 ✦ : [@antoneIIi](https://github.com/antoneIIi) is PonyTown's Lando Norris !
 
-✦ : [@cashreggister](https://github.com/cashreggister) is Goomy (Pokémon) !
+✦ : [@cashreggister](https://github.com/cashreggister) is Ponytown's Goomy (Pokémon) !
 
+✦ : [@sp2ke](https://github.com/sp3ke) is Ponytown's SpokeIsHere (Unstable Universe) !
 
 
 
