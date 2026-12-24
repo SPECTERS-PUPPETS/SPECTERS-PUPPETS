@@ -112,7 +112,9 @@
 
 ✦ : [@naturalharmoniaa](https://github.com/naturalharmoniaa) is Ponytown's Natural harmonia gropius (Pokémon) !
 
- ✦ : [@antoneIIi](https://github.com/antoneIIi) is PonyTown's Lando Norris !
+✦ : [@antoneIIi](https://github.com/antoneIIi) is PonyTown's Lando Norris !
+
+✦ : [@cashreggister](https://github.com/cashreggister) is Goomy (Pokémon) !
 
 
 
