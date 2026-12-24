@@ -45,6 +45,7 @@
 
 ✦ : [@ultronirl](https://github.com/ultronirl) fictionkins Ultron (Marvel) !
 
+✦ : [@zephhatred](https://github.com/zephhatred) fictionkins Travis Rapid (tmirb) !
 ㅤ
 
 ㅤ
