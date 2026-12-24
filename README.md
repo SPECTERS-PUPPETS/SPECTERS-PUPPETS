@@ -43,6 +43,8 @@
 
 ✦ : [@voidpup](https://github.com/voidpup) fictionkins Noli (Roblox) !
 
+✦ : [@ultronirl](https://github.com/ultronirl) fictionkins Ultron (Marvel) !
+
 ㅤ
 
 ㅤ
@@ -118,6 +120,9 @@
 
 ✦ : [@sp2ke](https://github.com/sp3ke) is Ponytown's SpokeIsHere (Unstable Universe) !
 
+✦ : [@ultronirl](https://github.com/ultronirl) is Ponytown's Ultron (Marvel) !
+
+✦ : [@Aspenolia](https://github.com/Aspenolia) is Ponytown's Lord Azure Wrath (Void Star/Roblox) !
 
 
 
