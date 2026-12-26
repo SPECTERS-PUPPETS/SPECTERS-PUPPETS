@@ -48,6 +48,10 @@
 ✦ : [@zephhatred](https://github.com/zephhatred) fictionkins Travis Rapid (tmirb) !
 
 ✦ : [@Coinsflips](https://github.com/Coinsflips) fictionkins Chance (Forsaken) !
+
+✦ : [@dr-vanta](https://github.com/dr-vanta) fictionkins Blu (Puzzleheads) !
+
+✦ : [@TheLongLongHoliday](https://github.com/TheLongLongHoliday) fictionkins Lt. Commander Data (Star Trek) !
 ㅤ
 
 ㅤ
@@ -131,6 +135,11 @@
 
 ✦ : [@Coinsflips](https://github.com/Coinsflips) is Ponytown's Chance (Forsaken) !
 
+✦ : [@dr-vanta](https://github.com/dr-vanta) is Ponytown's Blu (Puzzleheads) !
+
+✦ : [@TheLongLongHoliday](https://github.com/TheLongLongHoliday) is Ponytown's Lt. Commander Data (Star Trek) !
+
+✦ : [@Soapyypaws](https://github.com/Soapyypaws) is Ponytown's Contractee (Forsaken) !
 
 
 <p align="center"><img width="150" height="" alt="image" src="https://64.media.tumblr.com/ecbd2a246b0d5c12c7b746163022a59b/cdc8eb682477ecb6-f3/s2048x3072/34091b9d277f3e7ae4607ab24aa135f0f5b9ae2c.pnj" />
